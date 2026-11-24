@@ -74,8 +74,9 @@ Available in English, Spanish, French, German, Italian, Portuguese, Brazilian Po
 
 ## Install
 
-- **Google Play:** coming soon.
-- **APK:** download the latest version from [Releases](https://github.com/cruz-py/SpeedTV-app/releases) and install it on your Android TV, phone or tablet (Android 7.0 or newer). Version 1.0.8 is still there as the last TV-only build.
+- **Google Play:** coming soon, for Android TV, phones and tablets (Android 7.0 or newer).
+- Try everything free for 30 days, then a one-time payment of €1.99 unlocks SpeedTV forever on all your devices with the same Google account. No subscription.
+- APK downloads are no longer offered here: from version 1.2.0, SpeedTV is available only through Google Play.
 
 ## Getting started
 
@@ -85,7 +86,7 @@ Available in English, Spanish, French, German, Italian, Portuguese, Brazilian Po
 
 ## Support the project
 
-SpeedTV is free, with no ads and no tracking, and it's made in my spare time. If you enjoy it and want to help with its development, you can buy me a coffee:
+SpeedTV has no ads and no tracking, and it's made in my spare time. If you enjoy it and want to help with its development beyond the unlock, you can buy me a coffee:
 
 **[Donate with PayPal](https://www.paypal.com/paypalme/ruicruz27)**
 
