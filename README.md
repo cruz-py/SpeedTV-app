@@ -18,17 +18,19 @@ SpeedTV turns your own IPTV subscription into a proper TV experience. You get li
 
 ### Made for TV
 - Live TV, movies, series and radio in one place.
-- **TV guide (EPG)** with what's on now and next.
+- **TV guide (EPG)** starting at the current time, with one-click refresh right from the guide.
 - Favorites and your own custom lists.
 - Quick channel switching with the remote (Up/Down or CH+/CH−, or type the channel number) and a channel list over the picture.
 - **Multiview:** watch two channels at once.
+- **Visual modes:** choose between Performance (lightweight for older boxes) and Enhanced (frosted dialogs, ambient backdrop and accent glow).
 - Search across everything.
 - Resume movies and episodes where you left off.
 
 ### Playback
-- Hardware decoding with automatic software fallback for streams the TV can't decode.
+- Hardware decoding with automatic software fallback for streams the device can't decode.
+- Automatic field pairing for interlaced H.264 channels (1080i, 720i, 576i, 480i) over MPEG-TS and HLS.
 - MP2, AC3, E-AC3 and DTS audio support (FFmpeg).
-- HLS quality options, buffer presets and display refresh-rate matching.
+- Automatic HLS/MPEG-TS fallback, RTSP support, buffer presets and display refresh-rate matching.
 - Audio track and subtitle selection.
 
 ### On your phone and tablet
@@ -74,9 +76,8 @@ Available in English, Spanish, French, German, Italian, Portuguese, Brazilian Po
 
 ## Install
 
-- **Google Play:** coming soon, for Android TV, phones and tablets (Android 7.0 or newer).
-- Try everything free for 30 days, then a one-time payment of €1.99 unlocks SpeedTV forever on all your devices with the same Google account. No subscription.
-- APK downloads are no longer offered here: from version 1.2.0, SpeedTV is available only through Google Play.
+- **APK:** download the latest version from [Releases](https://github.com/cruz-py/SpeedTV-app/releases) and install it on your Android TV, phone or tablet (Android 7.0 or newer).
+- **Google Play:** coming soon.
 
 ## Getting started
 
@@ -86,7 +87,7 @@ Available in English, Spanish, French, German, Italian, Portuguese, Brazilian Po
 
 ## Support the project
 
-SpeedTV has no ads and no tracking, and it's made in my spare time. If you enjoy it and want to help with its development beyond the unlock, you can buy me a coffee:
+SpeedTV is free, with no ads and no tracking, and it's made in my spare time. If you enjoy it and want to help with its development, you can buy me a coffee:
 
 **[Donate with PayPal](https://www.paypal.com/paypalme/ruicruz27)**
 
